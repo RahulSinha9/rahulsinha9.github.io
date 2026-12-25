@@ -3,8 +3,6 @@ import { NAV_LINKS, PROFILE } from '../data/portfolio';
 import { BrandLogo } from './BrandLogo';
 
 export function Footer() {
-  const year = new Date().getFullYear();
-
   return (
     <footer className="border-t border-slate-800/80 bg-[#060A13]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -81,9 +79,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
-          <p>© {year} {PROFILE.name}. All rights reserved.</p>
-          <p>Designed &amp; Built by Rahul Kumar.</p>
+        <div className="pt-6 flex items-center justify-center text-center text-xs text-slate-400">
+          <p>© 2027 Rahul. All rights reserved. · Designed &amp; Built by Rahul</p>
         </div>
       </div>
     </footer>
